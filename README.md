@@ -8,7 +8,7 @@ Une plateforme complète d'apprentissage des mathématiques avec reconnaissance 
 - **Reconnaissance manuscrite** : Upload d'images d'équations écrites à la main
 - **Interface moderne** : Frontend React avec design responsive
 - **API REST** : Backend Django avec authentification JWT
-- **Tests automatisés** : Suite de tests pytest avec 85% de réussite
+- **Tests automatisés** : suite de tests pytest (API, OCR, résolution)
 - **Gestion utilisateurs** : Étudiants, professeurs, administrateurs
 
 ## 🏗️ Architecture

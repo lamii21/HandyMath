@@ -1,0 +1,17 @@
+# Python virtual environments and bytecode
+venv/
+venv_new/
+.venv/
+__pycache__/
+*.pyc
+
+# Local configuration and data: never commit secrets or user data
+.env
+.env.local
+!.env.example
+db.sqlite3
+
+# Frontend dependencies and builds
+node_modules/
+build/
+dist/
